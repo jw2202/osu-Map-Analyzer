@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs><linearGradient id="shape" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#58A6FF"/><stop offset="1" stop-color="#E0559A"/></linearGradient></defs>
+  <g transform="translate(16 16)">
+    <rect x="0" y="0" width="96" height="96" rx="21" fill="#181A23"/>
+    <rect x="0.75" y="0.75" width="94.5" height="94.5" rx="20.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+    <polygon points="48,30 60.73,35.27 66,48 60.73,60.73 48,66 35.27,60.73 30,48 35.27,35.27" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.25"/>
+    <line x1="48" y1="12" x2="48" y2="84" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.25"/>
+    <line x1="73.46" y1="22.54" x2="22.54" y2="73.46" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.25"/>
+    <line x1="84" y1="48" x2="12" y2="48" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.25"/>
+    <line x1="73.46" y1="73.46" x2="22.54" y2="22.54" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.25"/>
+    <polygon points="48,13.44 69.38,26.62 64.56,48 65.31,65.31 48,60.96 29.16,66.84 14.52,48 35.27,35.27" fill="url(#shape)" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="48,12 73.46,22.54 84,48 73.46,73.46 48,84 22.54,73.46 12,48 22.54,22.54" fill="none" stroke="#EEF0F5" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>

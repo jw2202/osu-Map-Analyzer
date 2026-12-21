@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>map-analyze</AssemblyName>
+    <RootNamespace>OsuMapAnalyzer.Analyze</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OsuMapAnalyzer.Engine\OsuMapAnalyzer.Engine.csproj" />
+    <ProjectReference Include="..\OsuMapAnalyzer.Memory\OsuMapAnalyzer.Memory.csproj" />
+  </ItemGroup>
+
+</Project>

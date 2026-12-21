@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>lazer-probe</AssemblyName>
+    <RootNamespace>OsuMapAnalyzer.Probe</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OsuMapAnalyzer.Memory\OsuMapAnalyzer.Memory.csproj" />
+  </ItemGroup>
+
+</Project>

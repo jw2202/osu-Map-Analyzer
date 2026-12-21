@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OsuMapAnalyzer.Analyze/OsuMapAnalyzer.Analyze.csproj" />
+    <Project Path="src/OsuMapAnalyzer.Engine/OsuMapAnalyzer.Engine.csproj" />
+    <Project Path="src/OsuMapAnalyzer.Memory/OsuMapAnalyzer.Memory.csproj" />
+    <Project Path="src/OsuMapAnalyzer.Overlay/OsuMapAnalyzer.Overlay.csproj" />
+    <Project Path="src/OsuMapAnalyzer.Probe/OsuMapAnalyzer.Probe.csproj" />
+  </Folder>
+</Solution>

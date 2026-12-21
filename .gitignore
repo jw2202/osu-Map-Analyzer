@@ -1,0 +1,26 @@
+# Build output
+bin/
+obj/
+artifacts/
+
+# Packages that "npm ci" restores (the in-game helper's asdf-overlay library, with its native binaries)
+node_modules/
+
+# Research data and one-off tools: beatmap files, API responses, logs and measurements.
+# Beatmaps are their mappers' work and are not redistributed here.
+analysis/
+
+# What is typed and uploaded in the extension stores' dashboards (listing texts, screenshots, promo
+# pictures): kept next to the project, not part of it.
+store/
+
+# Editors and local settings
+.vs/
+.idea/
+.vscode/
+.claude/
+*.user
+*.suo
+
+# Logs
+*.log

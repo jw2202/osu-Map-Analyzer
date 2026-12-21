@@ -1,0 +1,13 @@
+# Line feeds everywhere, on every system. The reference tables are compared byte for byte between the two
+# engines (extension/tests/compare.mjs), so they must not be rewritten on checkout.
+* text=auto eol=lf
+
+*.tsv text eol=lf
+*.cs text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+
+*.png binary
+*.jpg binary
+*.webp binary

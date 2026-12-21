@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <!--
+      Pinned on purpose. lazer ships a custom-built CoreCLR, and the stock DAC next to it cannot describe that
+      runtime's GC heap. ClrMD 3.1 and newer refuse to work without GC heap data ("Unable to create a ClrHeap");
+      the 2.x line tolerates it, and we only need type layouts and plain memory reads. 2.4.416101 is the newest
+      version verified against lazer 2026.1117.0 (3.1.512801, 4.0.732401, 4.1.745802 and 4.2.751201 all fail).
+      Re-test with the probe ("lazer-probe locate") before changing this.
+    -->
+    <PackageReference Include="Microsoft.Diagnostics.Runtime" Version="2.4.416101" />
+  </ItemGroup>
+
+</Project>

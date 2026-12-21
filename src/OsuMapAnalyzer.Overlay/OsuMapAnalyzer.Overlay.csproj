@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- A console window for now so the prototype can log what it is doing; this becomes WinExe + tray icon later. -->
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>lazer-overlay</AssemblyName>
+    <RootNamespace>OsuMapAnalyzer.Overlay</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+
+  <!-- The helper that draws the panel inside the game (only run when the overlay is started with its
+       in-game option), with the asdf-overlay library that "npm install" puts into ingame/node_modules. -->
+  <ItemGroup>
+    <Content Include="ingame\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OsuMapAnalyzer.Engine\OsuMapAnalyzer.Engine.csproj" />
+    <ProjectReference Include="..\OsuMapAnalyzer.Memory\OsuMapAnalyzer.Memory.csproj" />
+  </ItemGroup>
+
+</Project>

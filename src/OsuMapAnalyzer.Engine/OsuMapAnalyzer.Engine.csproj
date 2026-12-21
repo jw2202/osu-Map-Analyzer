@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <!--
+      lazer's own osu! ruleset, used to read beatmaps the way the game does: positions with stacking, slider
+      paths and the effect of mods. The indicators themselves do not use its difficulty or performance
+      formulas; the star rating is only displayed and used to pick comparable maps.
+    -->
+    <PackageReference Include="ppy.osu.Game.Rulesets.Osu" Version="2026.1204.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!--
+      What a map is compared with (see ReferenceMaps.cs and AngleFrequency.cs). Both files are written by
+      the map-analyze tool's build-reference command, which measures the tournament mappool maps listed in
+      Reference\tournament-pools.tsv (with the mod of the slot they were picked for) plus a sample of the
+      local library. The .osu files themselves are not part of the repository; the list says which ones
+      to get.
+    -->
+    <EmbeddedResource Include="Reference\reference-maps.tsv" LogicalName="reference-maps.tsv" />
+    <EmbeddedResource Include="Reference\angle-frequency.tsv" LogicalName="angle-frequency.tsv" />
+  </ItemGroup>
+
+</Project>

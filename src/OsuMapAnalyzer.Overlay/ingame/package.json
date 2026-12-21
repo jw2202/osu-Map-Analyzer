@@ -1,0 +1,11 @@
+{
+  "name": "osu-map-analyzer-ingame",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Draws the map analyzer's panel inside the game's own frame, for when no window can be shown over it (fullscreen).",
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "@asdf-overlay/core": "2.1.1"
+  }
+}
