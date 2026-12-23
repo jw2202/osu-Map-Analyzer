@@ -40,6 +40,9 @@ IF SOMETHING IS WRONG
   overlay.log in this folder holds what the overlay reported the last time it ran. Problems can be
   raised at https://github.com/jw2202/osu-Map-Analyzer/issues
 
+  The overlay is for 64-bit Windows and has only been tested on Windows 11. If it does not work on
+  another version of Windows, an issue there is welcome.
+
 
 LICENCES
 

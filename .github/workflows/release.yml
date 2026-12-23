@@ -66,9 +66,9 @@ jobs:
           version="${{ steps.version.outputs.version }}"
 
           cat > notes.md <<NOTES
-          **Overlay for osu!lazer and osu!stable (Windows 10 or 11, 64-bit):** download \`osu-map-analyzer-overlay-$version-win-x64.zip\`, unpack it anywhere and double-click **Start overlay.cmd**. Nothing has to be installed; \`README.txt\` in the download says the rest.
+          **Overlay for osu!lazer and osu!stable (64-bit Windows; tested on Windows 11 only):** download \`osu-map-analyzer-overlay-$version-win-x64.zip\`, unpack it anywhere and double-click **Start overlay.cmd**. Nothing has to be installed; \`README.txt\` in the download says the rest.
 
-          **Browser extension:** \`osu-map-analyzer-extension-$version.zip\` is the package for Chrome and Edge. Unpack it, open \`chrome://extensions\` (or \`edge://extensions\`), turn on Developer mode and choose "Load unpacked".
+          **Browser extension:** install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/osu-map-analyzer/pdgblfcaefjcbljlknpgemdipfddcgio). \`osu-map-analyzer-extension-$version.zip\` is the same package, for installing by hand in Chrome or Edge: unpack it, open \`chrome://extensions\` (or \`edge://extensions\`), turn on Developer mode and choose "Load unpacked".
           NOTES
 
           gh release create "$GITHUB_REF_NAME" \
